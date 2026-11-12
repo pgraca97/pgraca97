@@ -8,7 +8,7 @@ Before code I studied fashion design, which is probably why I care so much about
 
 The code is private, but the sites are live:
 
-- [menu.dolcesapore.pt](https://menu.dolcesapore.pt): digital menu for a restaurant, built with Next.js during my internship at Will Be
+- [menu.dolcesapore.pt](https://takeaway.dolcesapore.pt/en): digital menu for a restaurant, built with Next.js during my internship at Will Be
 - [joaquimmoreiradasilva.pt](https://joaquimmoreiradasilva.pt): freelance site with PHP, Tailwind CSS, Alpine.js and GSAP
 - [barcelosteamportugal.com](https://barcelosteamportugal.com): WordPress site
 
