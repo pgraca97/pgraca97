@@ -1,16 +1,17 @@
-## Hi there 👋
+# Paulo Graça
 
-<!--
-**pgraca97/pgraca97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend-leaning full-stack developer near Porto, Portugal. I mostly work with React, TypeScript and Node.js, and in 2025/26 I taught Vue.js and object-oriented JavaScript at ESMAD (Polytechnic of Porto), where I also graduated.
 
-Here are some ideas to get you started:
+Before code I studied fashion design, which is probably why I care so much about how things feel to use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Shipped for clients
+
+The code is private, but the sites are live:
+
+- [menu.dolcesapore.pt](https://menu.dolcesapore.pt): digital menu for a restaurant, built with Next.js during my internship at Will Be
+- [joaquimmoreiradasilva.pt](https://joaquimmoreiradasilva.pt): freelance site with PHP, Tailwind CSS, Alpine.js and GSAP
+- [barcelosteamportugal.com](https://barcelosteamportugal.com): WordPress site
+
+## Get in touch
+
+Open to junior frontend and full-stack roles. [LinkedIn](https://www.linkedin.com/in/paulogra%C3%A7a/)
