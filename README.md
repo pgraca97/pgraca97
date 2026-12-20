@@ -1,6 +1,6 @@
 # Paulo Graça
 
-Full-stack developer near Porto, Portugal. I mostly work with React, TypeScript and Node.js, and in 2025/26 I taught Vue.js and object-oriented JavaScript at ESMAD (Polytechnic of Porto), where I also graduated.
+AI Automation Engineer at BindTuning, near Porto, Portugal, working on automations and AI workflows on Microsoft 365. Before that I worked mostly with React, TypeScript and Node.js, and in 2025/26 I taught Vue.js and object-oriented JavaScript at ESMAD, Polytechnic of Porto (now FMAD, Technical University of Porto), where I also graduated.
 
 Before code I studied fashion design, which is probably why I care so much about how things feel to use.
 
@@ -19,4 +19,4 @@ The code is private, but the sites are live:
 
 ## Get in touch
 
-Open to junior full-stack roles in Portugal or the EU. [LinkedIn](https://www.linkedin.com/in/paulogra%C3%A7a/)
+Find me on [LinkedIn](https://www.linkedin.com/in/paulogra%C3%A7a/).
